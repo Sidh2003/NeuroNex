@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroNex - Emotion & Attention Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="logo">🧠 NeuroNex</h1>
+        <p class="tagline">AI Emotion & Attention-Based Learning System</p>
+    </header>
+
+    <main>
+        <section class="camera-section">
+            <div class="camera-card">
+                <video id="cameraFeed" autoplay muted></video>
+                <div class="overlay"></div>
+            </div>
+
+            <div class="status-box">
+                <h2>Current Status</h2>
+                <div class="status">
+                    <span class="dot" id="statusDot"></span>
+                    <p id="emotionStatus">Analyzing Emotion...</p>
+                </div>
+                <div class="status">
+                    <span class="dot" id="focusDot"></span>
+                    <p id="focusStatus">Checking Focus...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <h2>📊 AI Learning Dashboard</h2>
+            <div class="stats">
+                <div class="card">
+                    <h3>Average Focus</h3>
+                    <p id="avgFocus">0%</p>
+                </div>
+                <div class="card">
+                    <h3>Positive Emotion</h3>
+                    <p id="positiveEmotion">0%</p>
+                </div>
+                <div class="card">
+                    <h3>Attention Level</h3>
+                    <p id="attentionLevel">Calibrating...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 NeuroNex | Designed by Siddhesh Sonavane</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
