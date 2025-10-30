@@ -1,60 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NeuroNex - Emotion & Attention Learning</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroNex - Emotion & Attention Learning</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header class="header">
-        <h1 class="logo">🧠 NeuroNex</h1>
-        <p class="tagline">AI Emotion & Attention-Based Learning System</p>
-    </header>
+  <header class="header">
+    <h1 class="logo">🧠 NeuroNex</h1>
+    <p class="tagline">AI Emotion & Attention-Based Learning System</p>
+  </header>
 
-    <main>
-        <section class="camera-section">
-            <div class="camera-card">
-                <video id="cameraFeed" autoplay muted></video>
-                <div class="overlay"></div>
-            </div>
+  <main>
+    <section class="camera-section">
+      <div class="camera-container">
+        <div class="camera-frame">
+          <video id="cameraFeed" autoplay muted></video>
+          <div class="scan-overlay"></div>
+        </div>
+        <div class="camera-label">Live Emotion Detection</div>
+      </div>
 
-            <div class="status-box">
-                <h2>Current Status</h2>
-                <div class="status">
-                    <span class="dot" id="statusDot"></span>
-                    <p id="emotionStatus">Analyzing Emotion...</p>
-                </div>
-                <div class="status">
-                    <span class="dot" id="focusDot"></span>
-                    <p id="focusStatus">Checking Focus...</p>
-                </div>
-            </div>
-        </section>
+      <div class="status-panel">
+        <h2>Real-Time Analysis</h2>
+        <div class="status-item">
+          <span class="indicator" id="emotionDot"></span>
+          <p id="emotionStatus">Analyzing Emotion...</p>
+        </div>
+        <div class="status-item">
+          <span class="indicator" id="focusDot"></span>
+          <p id="focusStatus">Monitoring Focus...</p>
+        </div>
+        <div class="status-item">
+          <span class="indicator pulse"></span>
+          <p id="attentionLevel">Calibrating Sensors...</p>
+        </div>
+      </div>
+    </section>
 
-        <section class="dashboard">
-            <h2>📊 AI Learning Dashboard</h2>
-            <div class="stats">
-                <div class="card">
-                    <h3>Average Focus</h3>
-                    <p id="avgFocus">0%</p>
-                </div>
-                <div class="card">
-                    <h3>Positive Emotion</h3>
-                    <p id="positiveEmotion">0%</p>
-                </div>
-                <div class="card">
-                    <h3>Attention Level</h3>
-                    <p id="attentionLevel">Calibrating...</p>
-                </div>
-            </div>
-        </section>
-    </main>
+    <section class="dashboard">
+      <h2>📊 NeuroNex Analytics Dashboard</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>Average Focus</h3>
+          <p id="avgFocus">0%</p>
+        </div>
+        <div class="stat-card">
+          <h3>Positive Emotion Rate</h3>
+          <p id="positiveEmotion">0%</p>
+        </div>
+        <div class="stat-card">
+          <h3>Current Attention State</h3>
+          <p id="attentionState">Loading...</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-        <p>© 2025 NeuroNex | Designed by Siddhesh Sonavane</p>
-    </footer>
+  <footer>
+    <p>© 2025 NeuroNex | Designed by Siddhesh Sonavane</p>
+  </footer>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
